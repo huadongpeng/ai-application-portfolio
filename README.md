@@ -1,4 +1,36 @@
-# 花东鹏的 AI 应用工程作品集
+# Easton Hua — AI Application Engineering Portfolio / 花东鹏的 AI 应用工程作品集
+
+[English Overview](#english-overview) · [中文完整说明](#中文完整说明)
+
+---
+
+## English Overview
+
+I have **10+ years of enterprise software and full-stack delivery experience** (primarily **Java** and **C#/.NET**, alongside **Python** and **JavaScript/TypeScript** for automation and AI tooling). In recent maintenance and architecture work, I use AI-assisted coding while owning technical direction, problem decomposition, architecture tradeoffs, and verification.
+
+This repository presents three sanitized personal engineering projects focused on turning LLM APIs, existing tools, and business workflows into **inspectable, recoverable, human-in-the-loop applications** (application engineering—not training foundation models):
+
+| Project | Engineering Problem Solved | Materials (ZH) |
+| :--- | :--- | :--- |
+| **Personal Knowledge & Content Workflow** | Traceable retrieval citations and independently recoverable multi-platform publishing | [Case Study](case-studies/knowledge-workflow.md) |
+| **Multi-Work Writing & Review Workbench** | Preventing context drift in long-running tasks with a unified review & feedback entry point | [Case Study](case-studies/novel-review-workbench.md) |
+| **Easton Radar** | Cleaning, classifying, and preserving verifiable evidence links from public sources | [Case Study](case-studies/public-radar.md) · [Public Repo](https://github.com/huadongpeng/easton-radar) |
+
+### Runnable Local Verification Demo (Zero Dependencies)
+
+Includes a standalone Python 3.9+ stdlib demo (`examples/editorial_workflow.py`) using SQLite and synthetic data—no API keys or network calls required:
+
+```bash
+python examples/editorial_workflow.py --self-check
+```
+
+The self-check verifies **6 engineering behaviors**: unapproved send rejection, approval invalidation after content edits, approval invalidation after prompt-version changes, cross-process timeout recovery (`submissions=1, receipts=1`), idempotency-key payload conflict rejection, and preservation of sent history/operation keys. See [examples/README.md](examples/README.md) and [docs/EVIDENCE.md](docs/EVIDENCE.md) for exact verification boundaries.
+
+> Related: [Software Architecture Case Studies](https://github.com/huadongpeng/software-architecture-case-studies) (English enterprise architecture writeups)
+
+---
+
+## 中文完整说明
 
 我有十年以上企业软件和全栈交付经历，长期使用 Java、C#，也使用 Python、JavaScript 开发个人工具。近期主要在维护与架构升级中使用 AI 辅助编码，由我负责方向、问题拆解、方案判断和验收。
 
@@ -14,7 +46,7 @@
 
 我关注企业业务系统集成、知识检索、工作流和可靠交付，希望把长期业务工程经验与 AI 应用结合。
 
-## 运行本地样例
+### 运行本地样例
 
 Python 3.9 或更新版本，无第三方依赖、模型密钥或网络请求：
 
