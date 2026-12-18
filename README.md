@@ -61,3 +61,10 @@ python .\examples\editorial_workflow.py --self-check
 - [公开范围](docs/PUBLIC_SCOPE.md)
 
 本文档未包含雇主或客户源码、业务数据、精确住址、账号和凭据。
+
+---
+
+### Related Notes / 更多工程实测笔记
+
+- Personal site (**hdop家**): [https://www.huadongpeng.com/](https://www.huadongpeng.com/)
+- AI Engineering column / AI 工程专栏: [https://www.huadongpeng.com/categories/ai-engineering/](https://www.huadongpeng.com/categories/ai-engineering/)
